@@ -1,7 +1,7 @@
 * CLOCK UI
 
 clock__logo
-https:albinpraveen.ml
+https://albinpraveen.com
 
 Months abbreviated in
 
